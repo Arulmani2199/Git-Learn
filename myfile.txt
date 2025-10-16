@@ -1,1 +1,2 @@
-tthis is my first line of git class
+this is my first line of git class
+adding one line in myfile
